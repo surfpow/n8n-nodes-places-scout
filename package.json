@@ -1,10 +1,12 @@
 {
   "name": "n8n-nodes-places-scout",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n community node for Google Places Text Search with API key credential and field mask support",
   "license": "MIT",
   "homepage": "",
-  "keywords": ["n8n-community-node-package"],
+  "keywords": [
+    "n8n-community-node-package"
+  ],
   "author": {
     "name": "surfpow"
   },
@@ -21,12 +23,18 @@
     "release": "n8n-node release",
     "prepublishOnly": "n8n-node prerelease"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
-    "credentials": ["dist/credentials/PlacesScoutApi.credentials.js"],
-    "nodes": ["dist/nodes/PlacesScout/PlacesScout.node.js"]
+    "credentials": [
+      "dist/credentials/PlacesScoutApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/PlacesScout/PlacesScout.node.js"
+    ]
   },
   "devDependencies": {
     "@n8n/node-cli": "*",
@@ -35,5 +43,7 @@
     "release-it": "^19.0.4",
     "typescript": "5.9.2"
   },
-  "peerDependencies": { "n8n-workflow": "*" }
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
 }
